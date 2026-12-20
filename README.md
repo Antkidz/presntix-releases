@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.03-brightgreen" alt="Version 1.03">
+  <img src="https://img.shields.io/badge/version-1.04-brightgreen" alt="Version 1.04">
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-lightgrey" alt="macOS Apple Silicon">
-  <img src="https://img.shields.io/badge/Windows-beta-orange" alt="Windows beta">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-lightgrey" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/language-English%20%7C%20Indonesia-blue" alt="English | Indonesia">
 </p>
 
@@ -22,7 +22,7 @@
   <img src="assets/screenshot.png" alt="Presntix: scenes, multiview, program and preview, music deck, sampler and mixer" width="900">
 </p>
 
-> Test Presntix with your own screens and audio before an important event. The **Windows version is a Beta**, tried on one Windows PC so far.
+> Test Presntix with your own screens and audio before an important event. The Windows version has been tried on one Windows PC so far.
 
 ---
 
@@ -65,6 +65,7 @@ Presntix is made for the LED operator at events such as seminars, gala dinners, 
 - Keyboard hotkeys and **MIDI**
 - Interface in **English or Indonesian** (Settings → General)
 - Recovery after a crash, and a question before quitting while on air
+- The screen stays awake while the output, REC or NDI is on
 - Update check
 - **Frame rate** setting: 30 fps that follows the video, 30 fps or 60 fps
 
@@ -73,7 +74,7 @@ Presntix is made for the LED operator at events such as seminars, gala dinners, 
 | | |
 |---|---|
 | **macOS** | Apple Silicon Mac (M1 / M2 / M3 / M4), macOS 12 or later |
-| **Windows** | Windows 10 / 11, 64-bit: **Beta** (still being tested) |
+| **Windows** | Windows 10 / 11, 64-bit |
 | Recommended | A second screen / HDMI for the LED output, an audio interface for the sound system |
 
 ## Install (Mac)
@@ -91,13 +92,11 @@ That is normal: Presntix is free and does not use a paid Apple certificate. Once
 
 The first time you use a camera, capture card or NDI, macOS asks for **Camera / Microphone / Local Network** access: choose **Allow**.
 
-## Install (Windows, Beta)
-
-> **Beta** = still being tested: expect rough edges.
+## Install (Windows)
 
 1. From [Releases](https://github.com/Antkidz/presntix-releases/releases/latest) download either
-   - **`Presntix-Setup-x.y.z-windows-beta.exe`**: installer, or
-   - **`Presntix-Portable-x.y.z-windows-beta.exe`**: no install, just run it (handy on a USB stick).
+   - **`Presntix-Setup-x.y.z-windows.exe`**: installer, or
+   - **`Presntix-Portable-x.y.z-windows.exe`**: no install, just run it (handy on a USB stick).
 2. Windows may say **"Windows protected your PC"**: click **More info → Run anyway** (the app is free and not signed with a paid certificate).
 3. NDI works out of the box; no extra NDI software is needed.
 
@@ -120,7 +119,7 @@ Inspired by the workflow of **OBS Studio** (scenes, sources, Studio Mode). Presn
 
 **Presntix** adalah aplikasi playback untuk layar LED di event berbasis presentasi: scene dan layer, Preview / Program dengan transisi, output HDMI bersih, browser bawaan dengan tab untuk Google Slides, PDF, Now & Next Slide, timer, lower third (nama + jabatan) yang tetap tampil saat ganti scene, NDI input/output, deck musik dan playlist, sampler SFX, music cue per scene (crossfade / stop / lanjut), ducking otomatis musik saat MC bicara, mixer audio dengan PFL serta output Program / Cue terpisah, audio input (mic / audio interface) untuk rekaman multicam, dan rekam ke MP4. Tampilan bisa Bahasa Indonesia atau English (Settings → General).
 
-**Cara pasang (Mac Apple Silicon):** download `.dmg` dari [Releases](https://github.com/Antkidz/presntix-releases/releases/latest), seret Presntix ke Applications. Kalau macOS bilang aplikasi tidak bisa diverifikasi, buka *System Settings → Privacy & Security* lalu klik **Open Anyway** (sekali per versi). **Windows (Beta, masih tahap uji coba):** download `Presntix-Setup-…-windows-beta.exe` (installer) atau `Presntix-Portable-…-windows-beta.exe` (langsung jalan tanpa instal). Kalau muncul "Windows protected your PC", klik **More info → Run anyway**.
+**Cara pasang (Mac Apple Silicon):** download `.dmg` dari [Releases](https://github.com/Antkidz/presntix-releases/releases/latest), seret Presntix ke Applications. Kalau macOS bilang aplikasi tidak bisa diverifikasi, buka *System Settings → Privacy & Security* lalu klik **Open Anyway** (sekali per versi). **Windows:** download `Presntix-Setup-…-windows.exe` (installer) atau `Presntix-Portable-…-windows.exe` (langsung jalan tanpa instal). Kalau muncul "Windows protected your PC", klik **More info → Run anyway**.
 
 **Kredit:** semua coding dilakukan oleh Claude Code, konsep dan ide dari AntKidz Labs. Terinspirasi dari sistem OBS Studio (scene, source, Studio Mode); Presntix tidak memakai kode OBS.
 
