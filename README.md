@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-1.01-brightgreen" alt="Version 1.01">
+  <img src="https://img.shields.io/badge/version-1.02-brightgreen" alt="Version 1.02">
   <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-lightgrey" alt="macOS Apple Silicon">
   <img src="https://img.shields.io/badge/Windows-beta-orange" alt="Windows beta">
   <img src="https://img.shields.io/badge/language-English%20%7C%20Indonesia-blue" alt="English | Indonesia">
@@ -22,7 +22,7 @@
   <img src="assets/screenshot.png" alt="Presntix: scenes, multiview, program and preview, music deck, sampler and mixer" width="900">
 </p>
 
-> Test Presntix with your own screens and audio before an important event. The **Windows version is a Beta** and has not been tested on a real Windows PC yet.
+> Test Presntix with your own screens and audio before an important event. The **Windows version is a Beta**, still at [1.01](https://github.com/Antkidz/presntix-releases/releases/tag/v1.0.1), with known problems in the browser.
 
 ---
 
@@ -39,6 +39,9 @@ Presntix is made for the LED operator at events such as seminars, gala dinners, 
 **Visual**
 - Scenes with layers: position, size, crop, rotation, opacity, video filters (chroma key, color, LUT…), blending modes
 - Cut, Fade and other transitions with adjustable duration
+- **Now & Next Slide**: the slide on air, the next slide and the slide number, for Google Slides and PDF
+- **PDF** as a source, with Prev / Next page
+- Monitors and browser tabs can open in their own window, on another screen for example
 - **Built-in browser with tabs**: Google Slides (Google sign-in, videos in slides play with sound), Next / Prev slide buttons
 - **Scene as a source**: use a scene inside another scene, with safe editing while it is on air
 - **Shape / Rounded** filter: rounded corners, circle, oval, soft edge, border
@@ -49,7 +52,7 @@ Presntix is made for the LED operator at events such as seminars, gala dinners, 
 - **NDI** input and output (video + audio)
 
 **Audio**
-- Mixer: faders, mute, meters, **PFL** to headphones, FX per channel (EQ, compressor, limiter, gate, delay, **ducking**)
+- Mixer: faders, pan, stereo / mono / left / right per channel, mute, meters, **PFL** to headphones, FX per channel (EQ, compressor, limiter, gate, delay, **ducking**)
 - **Audio inputs** (mics, audio interface inputs, stereo or mono per input): they appear in the mixer while the device is connected and go to the recording and NDI, with or without the speakers
 - **Program** and **Cue** outputs on different audio devices, plus extra outputs mirrored to more interfaces
 - **Ducking (sidechain)**: the music dips automatically while the MC mic is speaking (threshold, amount, attack, hold, release). Only the speakers, recording and NDI are ducked; headphones (PFL) hear the music untouched
@@ -91,7 +94,7 @@ The first time you use a camera, capture card or NDI, macOS asks for **Camera / 
 
 > **Beta** = still being tested: expect rough edges.
 
-1. From [Releases](https://github.com/Antkidz/presntix-releases/releases/latest) download either
+1. From the [1.01 Beta release](https://github.com/Antkidz/presntix-releases/releases/tag/v1.0.1) download either
    - **`Presntix-Setup-x.y.z-windows-beta.exe`**: installer, or
    - **`Presntix-Portable-x.y.z-windows-beta.exe`**: no install, just run it (handy on a USB stick).
 2. Windows may say **"Windows protected your PC"**: click **More info → Run anyway** (the app is free and not signed with a paid certificate).
@@ -114,9 +117,9 @@ Inspired by the workflow of **OBS Studio** (scenes, sources, Studio Mode). Presn
 <details>
 <summary><b>Bahasa Indonesia</b></summary>
 
-**Presntix** adalah aplikasi playback untuk layar LED di event berbasis presentasi: scene dan layer, Preview / Program dengan transisi, output HDMI bersih, browser bawaan dengan tab untuk Google Slides, timer, lower third (nama + jabatan) yang tetap tampil saat ganti scene, NDI input/output, deck musik dan playlist, sampler SFX, music cue per scene (crossfade / stop / lanjut), ducking otomatis musik saat MC bicara, mixer audio dengan PFL serta output Program / Cue terpisah, audio input (mic / audio interface) untuk rekaman multicam, dan rekam ke MP4. Tampilan bisa Bahasa Indonesia atau English (Settings → General).
+**Presntix** adalah aplikasi playback untuk layar LED di event berbasis presentasi: scene dan layer, Preview / Program dengan transisi, output HDMI bersih, browser bawaan dengan tab untuk Google Slides, PDF, Now & Next Slide, timer, lower third (nama + jabatan) yang tetap tampil saat ganti scene, NDI input/output, deck musik dan playlist, sampler SFX, music cue per scene (crossfade / stop / lanjut), ducking otomatis musik saat MC bicara, mixer audio dengan PFL serta output Program / Cue terpisah, audio input (mic / audio interface) untuk rekaman multicam, dan rekam ke MP4. Tampilan bisa Bahasa Indonesia atau English (Settings → General).
 
-**Cara pasang (Mac Apple Silicon):** download `.dmg` dari [Releases](https://github.com/Antkidz/presntix-releases/releases/latest), seret Presntix ke Applications. Kalau macOS bilang aplikasi tidak bisa diverifikasi, buka *System Settings → Privacy & Security* lalu klik **Open Anyway** (sekali per versi). **Windows (Beta, masih tahap uji coba):** download `Presntix-Setup-…-windows-beta.exe` (installer) atau `Presntix-Portable-…-windows-beta.exe` (langsung jalan tanpa instal). Kalau muncul "Windows protected your PC", klik **More info → Run anyway**.
+**Cara pasang (Mac Apple Silicon):** download `.dmg` dari [Releases](https://github.com/Antkidz/presntix-releases/releases/latest), seret Presntix ke Applications. Kalau macOS bilang aplikasi tidak bisa diverifikasi, buka *System Settings → Privacy & Security* lalu klik **Open Anyway** (sekali per versi). **Windows (Beta, masih tahap uji coba, versi [1.01](https://github.com/Antkidz/presntix-releases/releases/tag/v1.0.1)):** download `Presntix-Setup-…-windows-beta.exe` (installer) atau `Presntix-Portable-…-windows-beta.exe` (langsung jalan tanpa instal). Kalau muncul "Windows protected your PC", klik **More info → Run anyway**.
 
 **Kredit:** semua coding dilakukan oleh Claude Code, konsep dan ide dari AntKidz Labs. Terinspirasi dari sistem OBS Studio (scene, source, Studio Mode); Presntix tidak memakai kode OBS.
 
